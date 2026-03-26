@@ -12,12 +12,4 @@ document.getElementById("registrationForm").addEventListener("submit", function(
     message.style.color = "green";
     message.textContent = "Registration successful!";
   }
-})
-function togglePassword() {
-    let passwordField = document.getElementById("password");
-    if (passwordField.type === "password") {
-        passwordField.type = "text";
-    } else {
-        passwordField.type = "password";
-    }
-};
+});
